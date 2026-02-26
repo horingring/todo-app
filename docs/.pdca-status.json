@@ -1,0 +1,520 @@
+{
+  "version": "2.0",
+  "lastUpdated": "2026-02-26T12:18:55.391Z",
+  "activeFeatures": [
+    "todo-app",
+    "api",
+    "auth",
+    "providers",
+    "ui",
+    "model",
+    "user",
+    "todo",
+    "todo-create",
+    "todo-edit",
+    "todo-delete",
+    "toggle-theme",
+    "header",
+    "todo-list",
+    "login",
+    "signup",
+    "todos"
+  ],
+  "primaryFeature": "todo-app",
+  "features": {
+    "todo-app": {
+      "phase": "do",
+      "startedAt": "2026-02-26T11:45:00.000Z",
+      "planPath": "docs/01-plan/features/todo-app.plan.md",
+      "designPath": "docs/02-design/features/todo-app.design.md",
+      "matchRate": null,
+      "iterationCount": 0,
+      "phaseNumber": 3,
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/app/page.tsx",
+      "timestamps": {
+        "lastUpdated": "2026-02-26T12:06:15.300Z"
+      }
+    },
+    "api": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:03:09.154Z",
+        "lastUpdated": "2026-02-26T12:03:51.989Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/entities/todo/api/todo.api.ts"
+    },
+    "auth": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:03:13.144Z",
+        "lastUpdated": "2026-02-26T12:18:55.391Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/shared/auth/token.ts"
+    },
+    "providers": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:03:22.742Z",
+        "lastUpdated": "2026-02-26T12:03:22.742Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/shared/providers/Providers.tsx"
+    },
+    "ui": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:03:29.442Z",
+        "lastUpdated": "2026-02-26T12:05:51.546Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/widgets/todo-list/ui/TodoListWidget.tsx"
+    },
+    "model": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:03:39.313Z",
+        "lastUpdated": "2026-02-26T12:03:55.887Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/entities/todo/model/useTodoList.ts"
+    },
+    "user": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:03:42.785Z",
+        "lastUpdated": "2026-02-26T12:03:42.785Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/entities/user/index.ts"
+    },
+    "todo": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:04:09.284Z",
+        "lastUpdated": "2026-02-26T12:04:09.284Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/entities/todo/index.ts"
+    },
+    "todo-create": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:04:54.679Z",
+        "lastUpdated": "2026-02-26T12:05:03.889Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/features/todo-create/index.ts"
+    },
+    "todo-edit": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:05:08.615Z",
+        "lastUpdated": "2026-02-26T12:05:12.174Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/features/todo-edit/index.ts"
+    },
+    "todo-delete": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:05:15.849Z",
+        "lastUpdated": "2026-02-26T12:05:18.609Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/features/todo-delete/index.ts"
+    },
+    "toggle-theme": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:05:24.043Z",
+        "lastUpdated": "2026-02-26T12:05:26.732Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/features/toggle-theme/index.ts"
+    },
+    "header": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:05:42.520Z",
+        "lastUpdated": "2026-02-26T12:05:42.520Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/widgets/header/index.ts"
+    },
+    "todo-list": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:05:54.561Z",
+        "lastUpdated": "2026-02-26T12:05:54.561Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/widgets/todo-list/index.ts"
+    },
+    "login": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:06:19.129Z",
+        "lastUpdated": "2026-02-26T12:06:19.129Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/app/auth/login/page.tsx"
+    },
+    "signup": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:06:23.109Z",
+        "lastUpdated": "2026-02-26T12:06:23.109Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/app/auth/signup/page.tsx"
+    },
+    "todos": {
+      "phase": "do",
+      "phaseNumber": 3,
+      "matchRate": null,
+      "iterationCount": 0,
+      "requirements": [],
+      "documents": {},
+      "timestamps": {
+        "started": "2026-02-26T12:06:26.715Z",
+        "lastUpdated": "2026-02-26T12:06:26.715Z"
+      },
+      "lastFile": "/Users/khlee/Desktop/practice/todo-app/app/todos/page.tsx"
+    }
+  },
+  "pipeline": {
+    "currentPhase": 2,
+    "level": "Dynamic",
+    "phaseHistory": [
+      {
+        "phase": "plan",
+        "feature": "todo-app",
+        "completedAt": "2026-02-26T11:45:00.000Z"
+      },
+      {
+        "phase": "design",
+        "feature": "todo-app",
+        "completedAt": "2026-02-26T11:50:00.000Z"
+      }
+    ]
+  },
+  "session": {
+    "startedAt": "2026-02-26T11:38:16.428Z",
+    "onboardingCompleted": true,
+    "lastActivity": "2026-02-26T12:18:55.391Z"
+  },
+  "history": [
+    {
+      "action": "plan",
+      "feature": "todo-app",
+      "timestamp": "2026-02-26T11:45:00.000Z"
+    },
+    {
+      "action": "design",
+      "feature": "todo-app",
+      "timestamp": "2026-02-26T11:50:00.000Z"
+    },
+    {
+      "timestamp": "2026-02-26T12:02:46.681Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:02:50.774Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:02:53.245Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:09.154Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:13.144Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:16.483Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:22.742Z",
+      "feature": "providers",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:29.442Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:39.313Z",
+      "feature": "model",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:42.785Z",
+      "feature": "user",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:45.968Z",
+      "feature": "model",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:51.989Z",
+      "feature": "api",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:03:55.887Z",
+      "feature": "model",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:06.315Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:09.284Z",
+      "feature": "todo",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:22.079Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:29.206Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:38.613Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:46.324Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:49.727Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:04:54.679Z",
+      "feature": "todo-create",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:00.283Z",
+      "feature": "todo-create",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:03.889Z",
+      "feature": "todo-create",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:08.615Z",
+      "feature": "todo-edit",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:12.174Z",
+      "feature": "todo-edit",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:15.849Z",
+      "feature": "todo-delete",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:18.609Z",
+      "feature": "todo-delete",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:24.043Z",
+      "feature": "toggle-theme",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:26.732Z",
+      "feature": "toggle-theme",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:39.433Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:42.520Z",
+      "feature": "header",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:51.546Z",
+      "feature": "ui",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:05:54.561Z",
+      "feature": "todo-list",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:06:00.721Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:06:08.927Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:06:15.300Z",
+      "feature": "todo-app",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:06:19.129Z",
+      "feature": "login",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:06:23.109Z",
+      "feature": "signup",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:06:26.715Z",
+      "feature": "todos",
+      "phase": "do",
+      "action": "updated"
+    },
+    {
+      "timestamp": "2026-02-26T12:18:55.391Z",
+      "feature": "auth",
+      "phase": "do",
+      "action": "updated"
+    }
+  ]
+}

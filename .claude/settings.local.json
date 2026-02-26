@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(bkit:pdca)",
+      "Bash(npm install 2>&1)",
+      "Bash(npm run dev 2>&1)",
+      "Skill(bkit:bkend-quickstart)",
+      "Bash(claude mcp list 2>/dev/null || echo \"MCP list not available via bash\")"
+    ]
+  }
+}
